@@ -138,3 +138,14 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .typewriter-caret { animation: none; }
 }
+
+
+/* Slideshow card: glows when hovered */
+.slide-card {
+  box-shadow: 0 20px 50px -30px rgb(0 0 0 / 0.35);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.slide-card:hover {
+  border-color: rgb(var(--accent));
+  box-shadow: 0 30px 70px -30px rgb(var(--accent) / 0.55);
+}
